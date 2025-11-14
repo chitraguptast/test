@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Greeting Generator",
+  "description": "An interactive application that uses the Gemini API to generate creative 'Hello World' style greetings. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
